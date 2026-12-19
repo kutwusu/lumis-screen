@@ -1,6 +1,6 @@
 {
   "version": "lumis-live-5m-v6",
-  "generated_at": "2026-12-19T17:31:39.155221+00:00",
+  "generated_at": "2026-12-19T20:29:02.178988+00:00",
   "research_only": true,
   "real_money_status": "5分足 LIVE / 60/60取得",
   "deck_size": 60,
@@ -682,7 +682,7 @@
       "reversal": true,
       "overheat": true,
       "sma50": 791.8361,
-      "sma200": 802.2658,
+      "sma200": 802.2659,
       "thesis": "ACTIVE",
       "held_core": false,
       "held_swing": false
